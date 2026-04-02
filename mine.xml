@@ -1,0 +1,168 @@
+<?xml version="1.0" encode-"utf-8"?>
+<items xmlns:ns="www.google.com">
+<category id="beverages">
+<in:name>Bournvita 3kg Tin</in:name>
+<price>#3,000.00</price>
+<quantity>10</quantity> 
+<amount>#38,000.00</amount>
+<batch>235467<batch> 
+<brand>Cadbury</brand>
+<expiry>21/03/2027</expiry>
+<product>Bournvita</product>
+<variation>Chocolate Flavour - 500g Tin</variation>
+<selflife>20 month</selflife>
+<nafdacnumber>NAFDAC/01/23456</nafdacnumber>
+</category>
+<pn:name>David</pn:name>
+<date_of_birth>22 may</date_of_birth>
+
+//INDIVIDUAL[.//NATIONALITY/VALUE[contains(text(),'Nigeria') 
+contains(text(),'Nigerian')]]
+
+
+<category id="Electronics">
+<name>iPhone 16 Pro</name>
+<price>1250000</price>
+<quantity>50</quantity>
+<amount>62500000</amount> 
+<batchNumber>IP16P-20250315</batchNumber>
+<brandName>Apple</brandName>
+<expiryDate>2027-12-31</expiryDate>
+<productionDate>2025-03-15</productionDate>
+<variation>256GB - Desert Titanium</variation>
+<shelfLife>24 months</shelfLife> 
+<nafdacNumber>NAFDAC/01/23456</nafdacNumber>
+</category>
+
+
+<category id="Dairy">
+<name>Peak Full Cream Evaporated Milk</name>
+<price>1250</price>
+<quantity>1</quantity>
+<amount>1250</amount>
+<batchNumber>PK250228X</batchNumber>
+<brandName>Peak</brandName>
+<expiryDate>2027-02-28</expiryDate>
+<productionDate>2025-02-20</productionDate>
+<variation>170g Tin</variation>
+<shelfLife>18 months</shelfLife>
+<nafdacNumber>01-7890</nafdacNumber>
+</category>
+
+<category id="Food">
+<name>Indomie Instant Noodles</name>
+<price>450</price>
+<quantity>200</quantity>
+<amount>90000</amount>
+<batchNumber>IN250320C</batchNumber>
+<brandName>Dufil Prima</brandName>
+<expiryDate>2026-09-30</expiryDate>
+<productionDate>2025-03-25</productionDate>
+<variation>Chicken Flavour - 70g Pack</variation>
+<shelfLife>12 months</shelfLife>
+<nafdacNumber>01-4567</nafdacNumber>
+</category>
+
+
+<category id="Beverage">
+<name>Milo</name>
+<price>1650</price>
+<quantity>80</quantity>
+<amount>132000</amount>
+<batchNumber>ML250310B</batchNumber>
+<brandName>Nestle</brandName>
+<expiryDate>2027-07-10</expiryDate>
+<productionDate>2025-03-10</productionDate>
+<variation>500g Tin - Chocolate</variation>
+<shelfLife>24 months</shelfLife>
+<nafdacNumber>01-2345</nafdacNumber>
+
+
+<category id="Beverage">
+<name>Bournvita Chocolate Malt Drink</name>
+<price>1850</price>
+<quantity>120</quantity>
+<amount>222000</amount>
+<batchNumber>BV250315A</batchNumber>
+<brandName>Cadbury</brandName>
+<expiryDate>2027-08-15</expiryDate>
+<productionDate>2025-03-20</productionDate>
+<variation>500g Tin</variation>
+<shelfLife>24 months</shelfLife>
+<nafdacNumber>B1-0487</nafdacNumber>
+</category>
+
+<category id="snack">
+<name>Tom Tom Sweet</name>
+<price>150</price>
+<quantity>600</quantity>
+<amount>90000</amount>
+<batchNumber>TT250325CC</batchNumber>
+<brandName>Cadbury</brandName>
+<expiryDate>2027-05-25</expiryDate>
+<productionDate>2025-03-25</productionDate>
+<variation>Pack of 50</variation>
+<shelfLife>24 months</shelfLife>
+<nafdacNumber>01-3344</nafdacNumber>
+</category>
+
+<category id="seasonig">
+<name>Benny Seasoning</name>
+<price>320</price>
+<quantity>300</quantity>
+<amount>96000</amount>
+<batchNumber>BS250320BB</batchNumber>
+<brandName>Local Brand</brandName>
+<expiryDate>2027-08-20</expiryDate>
+<productionDate>2025-03-20</productionDate>
+<variation>100g Powder</variation>
+<shelfLife>18 months</shelfLife>
+<nafdacNumber>01-8899</nafdacNumber>
+</category>
+
+<category id="beverage">
+<name>Benny Seasoning</name>
+<price>320</price>
+<quantity>300</quantity>
+<amount>96000</amount>
+<batchNumber>BS250320BB</batchNumber>
+<brandName>Local Brand</brandName>
+<expiryDate>2027-08-20</expiryDate>
+<productionDate>2025-03-20</productionDate>
+<variation>100g Powder</variation>
+<shelfLife>18 months</shelfLife>
+<nafdacNumber>01-8899</nafdacNumber>
+</category>
+
+
+<category id="dairy">
+<name>Amul Full Cream Milk</name>
+<price>1150</price> 
+<quantity>95</quantity>
+<amount>109250</amount>
+<batchNumber>AM250401Y</batchNumber>
+<brandName>Amul</brandName>
+<expiryDate>2027-03-01</expiryDate>
+<productionDate>2025-04-01</productionDate>
+<variation>170g Tin</variation>
+<shelfLife>18 months</shelfLife>
+<nafdacNumber>01-2233</nafdacNumber>
+</category>
+
+
+<category id="beverage">
+<name>Chi Exotic Juice</name>
+<price>900</price>
+<quantity>140</quantity>
+<amount>126000</amount>
+<batchNumber>CE250325X</batchNumber>
+<brandName>Chi Limited</brandName>
+<expiryDate>2026-07-25</expiryDate>
+<productionDate>2025-03-25</productionDate>
+<variation>1L - Mango</variation>
+<shelfLife>12 months</shelfLife>
+<nafdacNumber>01-9900</nafdacNumber>
+</category>
+
+
+</items>

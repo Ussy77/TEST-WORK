@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<class>
+    <class_name>Class 3</class_name>
+    <academic_year>2025/2026</academic_year>
+    <students>
+        <student>
+            <id>001</id>
+            <first_name>Aisha</first_name>
+            <last_name>Ahmed</last_name>
+            <gender>Female</gender>
+            <age>9</age>
+            <date_of_birth>2016-05-12</date_of_birth>
+            <parent_name>Mr. Ibrahim Ahmed</parent_name>
+            <phone>08012345678</phone>
+        </student>
+
+        <student>
+            <id>002</id>
+            <first_name>Chinedu</first_name>
+            <last_name>Okoro</last_name>
+            <gender>Male</gender>
+            <age>8</age>
+            <date_of_birth>2017-03-22</date_of_birth>
+            <parent_name>Mrs. Chioma Okoro</parent_name>
+            <phone>08023456789</phone>
+        </student>
+
+        <student>
+            <id>003</id>
+            <first_name>Fatima</first_name>
+            <last_name>Yusuf</last_name>
+            <gender>Female</gender>
+            <age>9</age>
+            <date_of_birth>2016-08-15</date_of_birth>
+            <parent_name>Mr. Musa Yusuf</parent_name>
+            <phone>08034567890</phone>
+        </student>
+
+        <student>
+            <id>004</id>
+            <first_name>Emmanuel</first_name>
+            <last_name>Okafor</last_name>
+            <gender>Male</gender>
+            <age>8</age>
+            <date_of_birth>2017-01-10</date_of_birth>
+            <parent_name>Mr. John Okafor</parent_name>
+            <phone>08045678901</phone>
+        </student>
+
+        <student>
+            <id>005</id>
+            <first_name>Zainab</first_name>
+            <last_name>Bello</last_name>
+            <gender>Female</gender>
+            <age>9</age>
+            <date_of_birth>2016-11-05</date_of_birth>
+            <parent_name>Mrs. Amina Bello</parent_name>
+            <phone>08056789012</phone>
+        </student>
+
+        <student>
+            <id>006</id>
+            <first_name>David</first_name>
+            <last_name>Eze</last_name>
+            <gender>Male</gender>
+            <age>8</age>
+            <date_of_birth>2017-06-30</date_of_birth>
+            <parent_name>Mr. Peter Eze</parent_name>
+            <phone>08067890123</phone>
+        </student>
+
+        <student>
+            <id>007</id>
+            <first_name>Mariam</first_name>
+            <last_name>Abdullahi</last_name>
+            <gender>Female</gender>
+            <age>9</age>
+            <date_of_birth>2016-09-18</date_of_birth>
+            <parent_name>Mr. Sani Abdullahi</parent_name>
+            <phone>08078901234</phone>
+        </student>
+
+        <student>
+            <id>008</id>
+            <first_name>Joseph</first_name>
+            <last_name>Adebayo</last_name>
+            <gender>Male</gender>
+            <age>8</age>
+            <date_of_birth>2017-02-25</date_of_birth>
+            <parent_name>Mrs. Grace Adebayo</parent_name>
+            <phone>08089012345</phone>
+        </student>
+
+        <student>
+            <id>009</id>
+            <first_name>Hauwa</first_name>
+            <last_name>Mohammed</last_name>
+            <gender>Female</gender>
+            <age>9</age>
+            <date_of_birth>2016-07-08</date_of_birth>
+            <parent_name>Mr. Ali Mohammed</parent_name>
+            <phone>08090123456</phone>
+        </student>
+
+        <student>
+            <id>010</id>
+            <first_name>Samuel</first_name>
+            <last_name>Ifeanyi</last_name>
+            <gender>Male</gender>
+            <age>8</age>
+            <date_of_birth>2017-04-14</date_of_birth>
+            <parent_name>Mr. Chukwudi Ifeanyi</parent_name>
+            <phone>08091234567</phone>
+        </student>
+    </students>
+</class>

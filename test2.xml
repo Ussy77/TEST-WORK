@@ -1,0 +1,96 @@
+{
+  "shop_name": "Bello's Supermarket",
+  "location": "Abuja, FCT, Nigeria",
+  "products": [
+    {
+      "id": "P001",
+      "name": "Rice (Golden Penny)",
+      "category": "Groceries",
+      "price": 4500,
+      "currency": "NGN",
+      "stock": 120,
+      "unit": "5kg bag"
+    },
+    {
+      "id": "P002",
+      "name": "Indomie Instant Noodles",
+      "category": "Groceries",
+      "price": 150,
+      "currency": "NGN",
+      "stock": 450,
+      "unit": "70g pack"
+    },
+    {
+      "id": "P003",
+      "name": "Peak Milk (Evaporated)",
+      "category": "Dairy",
+      "price": 450,
+      "currency": "NGN",
+      "stock": 85,
+      "unit": "170g tin"
+    },
+    {
+      "id": "P004",
+      "name": "Dangote Sugar",
+      "category": "Groceries",
+      "price": 1200,
+      "currency": "NGN",
+      "stock": 95,
+      "unit": "1kg pack"
+    },
+    {
+      "id": "P005",
+      "name": "Mr. Chef Vegetable Oil",
+      "category": "Cooking Oil",
+      "price": 2800,
+      "currency": "NGN",
+      "stock": 60,
+      "unit": "5 liters"
+    },
+    {
+      "id": "P006",
+      "name": "Milo Chocolate Drink",
+      "category": "Beverages",
+      "price": 850,
+      "currency": "NGN",
+      "stock": 140,
+      "unit": "500g tin"
+    },
+    {
+      "id": "P007",
+      "name": "Close-Up Toothpaste",
+      "category": "Toiletries",
+      "price": 450,
+      "currency": "NGN",
+      "stock": 200,
+      "unit": "140g tube"
+    },
+    {
+      "id": "P008",
+      "name": "Sachet Water (Pure Water)",
+      "category": "Beverages",
+      "price": 10,
+      "currency": "NGN",
+      "stock": 1500,
+      "unit": "60cl sachet"
+    },
+    {
+      "id": "P009",
+      "name": "Galaxy Detergent Powder",
+      "category": "Household",
+      "price": 650,
+      "currency": "NGN",
+      "stock": 75,
+      "unit": "1kg pack"
+    },
+    {
+      "id": "P010",
+      "name": "Lagos Bread (Family Size)",
+      "category": "Bakery",
+      "price": 800,
+      "currency": "NGN",
+      "stock": 55,
+      "unit": "loaf"
+    }
+  ]
+}
